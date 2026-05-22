@@ -29,7 +29,6 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, e Jupyter Notebook.
 ```
 python3 -m venv venv
 source venv/bin/activate
-deactivate
 ```
 
 ### Instalar dependências
@@ -37,7 +36,7 @@ deactivate
 pip3 install pandas numpy scipy matplotlib seaborn jupyter
 ```
 
-### Executar o Jupyter Notebook
+### Executar o notebook
 ```
 jupyter notebook
 ```
